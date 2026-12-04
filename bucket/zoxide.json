@@ -1,7 +1,7 @@
 {
-    "version": "0.10.0",
-    "url": "https://ghfast.top/https://github.com/ajeetdsouza/zoxide/releases/download/v0.10.0/zoxide-0.10.0-x86_64-pc-windows-msvc.zip",
-    "hash": "f465ae548f8754c8e7edbc60b45fbf58c92bfe123db83d790252d6810fa5daf1",
+    "version": "0.11.0",
+    "url": "https://ghfast.top/https://github.com/ajeetdsouza/zoxide/releases/download/v0.11.0/zoxide-0.11.0-x86_64-pc-windows-msvc.zip",
+    "hash": "cfc6e70f4daa794502023f90eb810756e678e90c7c98d8b95e55c26daa25c6e8",
     "license": "GPL-3.0-only",
     "bin": [
         [
@@ -27,7 +27,7 @@
     },
     "notes": [
         "Other available assets:",
-        "https://ghfast.top/https://github.com/ajeetdsouza/zoxide/archive/refs/tags/v0.10.0.zip"
+        "https://ghfast.top/https://github.com/ajeetdsouza/zoxide/archive/refs/tags/v0.11.0.zip"
     ],
     "post_install": [
         "$lineToAdd = 'Invoke-Expression (& { (zoxide init powershell | Out-String) })'",
