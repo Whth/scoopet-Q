@@ -1,7 +1,7 @@
 {
-    "version": "5.1.2",
-    "url": "https://ghfast.top/https://github.com/HardcoreSK/HSK-Launcher/archive/refs/tags/5.1.2.zip",
-    "hash": "3b31e76404695aa4ab2bacb66343af71261e5d171f62f28edb5f48924dfac90f",
+    "version": "5.1.4",
+    "url": "https://ghfast.top/https://github.com/HardcoreSK/HSK-Launcher/archive/refs/tags/5.1.4.zip",
+    "hash": "0386e0705b02e3981bade62fb212b16f7ff222349cf2d55be52fb67fc31e3251",
     "license": "GPL-3.0-only",
     "shortcuts": [
         [
@@ -9,7 +9,7 @@
             "HSK Launcher"
         ]
     ],
-    "extract_dir": "HSK-Launcher-5.1.2",
+    "extract_dir": "HSK-Launcher-5.1.4",
     "homepage": "https://github.com/HardcoreSK/HSK-Launcher",
     "description": "Launcher for HardcoreSK modpack.",
     "checkver": {
