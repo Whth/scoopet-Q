@@ -1,10 +1,10 @@
 {
-    "version": "1.0.6",
+    "version": "1.0.8",
     "description": "Terminal with the workspace wired in. Built by Stencil Labs.",
     "homepage": "https://stencil.so/tern",
     "license": "MIT",
-    "url": "https://gh-proxy.org/https://github.com/stencil-hq/tern/releases/download/v1.0.6/Tern-1.0.6-windows-x86_64.zip",
-    "hash": "1c509f1a3b5020e001b197c7581ad988faa2a2964a81a362480b200dd21d43ea",
+    "url": "https://gh-proxy.org/https://github.com/stencil-hq/tern/releases/download/v1.0.8/Tern-1.0.8-windows-x86_64.zip",
+    "hash": "9f06729930caa77e3d3819980ae179d6e5f4c502860403134bb7dfd3d3fbfe7d",
     "extract_dir": "tern",
     "bin": "tern.exe",
     "shortcuts": [
