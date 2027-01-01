@@ -1,6 +1,6 @@
 {
     "version": "9.7.0",
-    "url": "https://ghfast.top/https://github.com/PBH-BTN/PeerBanHelper/releases/download/v9.7.0/PeerBanHelper_Windows_9.7.0_Portable.zip",
+    "url": "https://gh-proxy.org/https://github.com/PBH-BTN/PeerBanHelper/releases/download/v9.7.0/PeerBanHelper_Windows_9.7.0_Portable.zip",
     "hash": "e1a99aa4bac1c35bb129d9f9526beee93d9b2e042cb392e0d445a96df8e6be11",
     "license": "GPL-3.0-only",
     "bin": [
@@ -22,24 +22,24 @@
         "github": "https://github.com/PBH-BTN/PeerBanHelper"
     },
     "autoupdate": {
-        "url": "https://ghfast.top/https://github.com/PBH-BTN/PeerBanHelper/releases/download/v$version/PeerBanHelper_Windows_$version_Portable.zip",
+        "url": "https://gh-proxy.org/https://github.com/PBH-BTN/PeerBanHelper/releases/download/v$version/PeerBanHelper_Windows_$version_Portable.zip",
         "hash": {
             "url": "https://github.com/PBH-BTN/PeerBanHelper/releases/download/v$version/PeerBanHelper_Windows_$version_Portable.zip.sha256"
         },
         "notes": [
             "Other available assets:",
-            "https://ghfast.top/https://github.com/PBH-BTN/PeerBanHelper/releases/download/v$version/PeerBanHelper_$version.zip",
-            "https://ghfast.top/https://github.com/PBH-BTN/PeerBanHelper/releases/download/v$version/PeerBanHelper_Installers.tar.gz",
-            "https://ghfast.top/https://github.com/PBH-BTN/PeerBanHelper/releases/download/v$version/PeerBanHelper_windows-x64_$version_nojava.exe",
-            "https://ghfast.top/https://github.com/PBH-BTN/PeerBanHelper/archive/refs/tags/v$version.zip"
+            "https://gh-proxy.org/https://github.com/PBH-BTN/PeerBanHelper/releases/download/v$version/PeerBanHelper_$version.zip",
+            "https://gh-proxy.org/https://github.com/PBH-BTN/PeerBanHelper/releases/download/v$version/PeerBanHelper_Installers.tar.gz",
+            "https://gh-proxy.org/https://github.com/PBH-BTN/PeerBanHelper/releases/download/v$version/PeerBanHelper_windows-x64_$version_nojava.exe",
+            "https://gh-proxy.org/https://github.com/PBH-BTN/PeerBanHelper/archive/refs/tags/v$version.zip"
         ]
     },
     "notes": [
         "Other available assets:",
-        "https://ghfast.top/https://github.com/PBH-BTN/PeerBanHelper/releases/download/v9.7.0/PeerBanHelper_9.7.0.zip",
-        "https://ghfast.top/https://github.com/PBH-BTN/PeerBanHelper/releases/download/v9.7.0/PeerBanHelper_Installers.tar.gz",
-        "https://ghfast.top/https://github.com/PBH-BTN/PeerBanHelper/releases/download/v9.7.0/PeerBanHelper_windows-x64_9.7.0_nojava.exe",
-        "https://ghfast.top/https://github.com/PBH-BTN/PeerBanHelper/archive/refs/tags/v9.7.0.zip"
+        "https://gh-proxy.org/https://github.com/PBH-BTN/PeerBanHelper/releases/download/v9.7.0/PeerBanHelper_9.7.0.zip",
+        "https://gh-proxy.org/https://github.com/PBH-BTN/PeerBanHelper/releases/download/v9.7.0/PeerBanHelper_Installers.tar.gz",
+        "https://gh-proxy.org/https://github.com/PBH-BTN/PeerBanHelper/releases/download/v9.7.0/PeerBanHelper_windows-x64_9.7.0_nojava.exe",
+        "https://gh-proxy.org/https://github.com/PBH-BTN/PeerBanHelper/archive/refs/tags/v9.7.0.zip"
     ],
     "persist": "data"
 }

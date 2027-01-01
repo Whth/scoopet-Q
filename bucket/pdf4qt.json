@@ -3,7 +3,7 @@
     "description": "Open source PDF editor",
     "homepage": "https://jakubmelka.github.io/",
     "license": "MIT",
-    "url": "https://ghfast.top/https://github.com/JakubMelka/PDF4QT/releases/download/v1.7.2.0/PDF4QT-Windows-1.7.2.0.zip",
+    "url": "https://gh-proxy.org/https://github.com/JakubMelka/PDF4QT/releases/download/v1.7.2.0/PDF4QT-Windows-1.7.2.0.zip",
     "hash": "ce54b47ff5bb07d2ffc712d8a6fb0c0389c4d4a5eeead1fdba9fe117cc7e60b4",
     "bin": [
         "Pdf4QtDiff.exe",
@@ -38,6 +38,6 @@
         "github": "https://github.com/JakubMelka/PDF4QT"
     },
     "autoupdate": {
-        "url": "https://ghfast.top/https://github.com/JakubMelka/PDF4QT/releases/download/v$version/PDF4QT-Windows-$version.zip"
+        "url": "https://gh-proxy.org/https://github.com/JakubMelka/PDF4QT/releases/download/v$version/PDF4QT-Windows-$version.zip"
     }
 }

@@ -1,6 +1,6 @@
 {
     "version": "0.14.5",
-    "url": "https://ghfast.top/https://github.com/wavetermdev/waveterm/releases/download/v0.14.5/Wave-win32-x64-0.14.5.msi",
+    "url": "https://gh-proxy.org/https://github.com/wavetermdev/waveterm/releases/download/v0.14.5/Wave-win32-x64-0.14.5.msi",
     "hash": "a370081703226ef51f113af68716373a3e732a006d82c5a769abfbfb0ac7ea4b",
     "license": "Apache-2.0",
     "shortcuts": [
@@ -16,7 +16,7 @@
         "github": "https://github.com/wavetermdev/waveterm"
     },
     "autoupdate": {
-        "url": "https://ghfast.top/https://github.com/wavetermdev/waveterm/releases/download/v$version/Wave-win32-x64-$version.msi",
+        "url": "https://gh-proxy.org/https://github.com/wavetermdev/waveterm/releases/download/v$version/Wave-win32-x64-$version.msi",
         "hash": {
             "url": "$url.sha256"
         }

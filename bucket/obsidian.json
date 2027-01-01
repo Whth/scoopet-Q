@@ -6,7 +6,7 @@
         "identifier": "Proprietary",
         "url": "https://obsidian.md/eula"
     },
-    "url": "https://ghfast.top/https://github.com/obsidianmd/obsidian-releases/releases/download/v1.15.1/Obsidian-1.15.1.exe#/dl.7z",
+    "url": "https://gh-proxy.org/https://github.com/obsidianmd/obsidian-releases/releases/download/v1.15.1/Obsidian-1.15.1.exe#/dl.7z",
     "hash": "218c7d30acc065355ce94719dd996d5e2a2347cde3811ea5dc29380583f02b58",
     "architecture": {
         "64bit": {
@@ -36,6 +36,6 @@
         "github": "https://github.com/obsidianmd/obsidian-releases"
     },
     "autoupdate": {
-        "url": "https://ghfast.top/https://github.com/obsidianmd/obsidian-releases/releases/download/v$version/Obsidian-$version.exe#/dl.7z"
+        "url": "https://gh-proxy.org/https://github.com/obsidianmd/obsidian-releases/releases/download/v$version/Obsidian-$version.exe#/dl.7z"
     }
 }

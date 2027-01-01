@@ -1,6 +1,6 @@
 {
     "version": "3.0.0",
-    "url": "https://ghfast.top/https://github.com/wakatime/desktop-wakatime/releases/download/v3.0.0/wakatime-win32.exe#dl.7z",
+    "url": "https://gh-proxy.org/https://github.com/wakatime/desktop-wakatime/releases/download/v3.0.0/wakatime-win32.exe#dl.7z",
     "hash": "d1cc2e70257525648578b0e6267926b2c94d5a7370f399e69eb1da599f337bdd",
     "license": "BSD-3-Clause",
     "shortcuts": [
@@ -20,17 +20,17 @@
         "Remove-Item \"$dir\\`$PLUGINSDIR\",\"$dir\\`$R0\" -Force -Recurse"
     ],
     "autoupdate": {
-        "url": "https://ghfast.top/https://github.com/wakatime/desktop-wakatime/releases/download/v$version/wakatime-win32.exe#dl.7z",
+        "url": "https://gh-proxy.org/https://github.com/wakatime/desktop-wakatime/releases/download/v$version/wakatime-win32.exe#dl.7z",
         "hash": {
             "url": "$url.sha256"
         },
         "notes": [
             "Other available assets:",
-            "https://ghfast.top/https://github.com/wakatime/desktop-wakatime/archive/refs/tags/v$version.zip"
+            "https://gh-proxy.org/https://github.com/wakatime/desktop-wakatime/archive/refs/tags/v$version.zip"
         ]
     },
     "notes": [
         "Other available assets:",
-        "https://ghfast.top/https://github.com/wakatime/desktop-wakatime/archive/refs/tags/v3.0.0.zip"
+        "https://gh-proxy.org/https://github.com/wakatime/desktop-wakatime/archive/refs/tags/v3.0.0.zip"
     ]
 }

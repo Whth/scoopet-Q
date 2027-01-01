@@ -1,0 +1,42 @@
+{
+    "version": "2.0.0-alpha.6",
+    "description": "A highly automated and intuitive digital audio workstation (DAW).",
+    "homepage": "https://www.zrythm.org",
+    "license": "AGPL-3.0-only",
+    "architecture": {
+        "64bit": {
+            "url": "https://gh-proxy.org/https://github.com/zrythm/zrythm/releases/download/v2.0.0-alpha.6/Zrythm-2.0.0-alpha.6-win64.exe",
+            "hash": "0a1b08074783b4f8b7a404ffd76b497c830999f6ece2269b6915bb9e95c1e886"
+        },
+        "arm64": {
+            "url": "https://gh-proxy.org/https://github.com/zrythm/zrythm/releases/download/v2.0.0-alpha.6/Zrythm-2.0.0-alpha.6-win-arm64ec.exe",
+            "hash": "b77df21ea18f9fceec0eb13df6a0c5f7978af0c2f23dd09283050f70383612c0"
+        }
+    },
+    "innosetup": true,
+    "bin": "bin\\zrythm.exe",
+    "shortcuts": [
+        [
+            "bin\\zrythm.exe",
+            "Zrythm"
+        ]
+    ],
+    "checkver": {
+        "url": "https://api.github.com/repos/zrythm/zrythm/releases",
+        "regex": "browser_download_url.*?releases/download/(?<tag>v[\\w.+-]+)/Zrythm-[\\w.+-]+-win64\\.exe",
+        "replace": "${tag}"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://gh-proxy.org/https://github.com/zrythm/zrythm/releases/download/v$version/Zrythm-$version-win64.exe"
+            },
+            "arm64": {
+                "url": "https://gh-proxy.org/https://github.com/zrythm/zrythm/releases/download/v$version/Zrythm-$version-win-arm64ec.exe"
+            }
+        },
+        "hash": {
+            "mode": "download"
+        }
+    }
+}

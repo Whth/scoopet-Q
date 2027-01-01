@@ -1,6 +1,6 @@
 {
     "version": "0.29.2",
-    "url": "https://ghfast.top/https://github.com/Canner/WrenAI/releases/download/0.29.2/wren-launcher-windows.zip",
+    "url": "https://gh-proxy.org/https://github.com/Canner/WrenAI/releases/download/0.29.2/wren-launcher-windows.zip",
     "hash": "119f9e381ddd46dc0ec27871abf09aca0fbf03aeb1ea7163e3c7bc7fabe99929",
     "license": "AGPL-3.0-only",
     "bin": "wren-launcher-windows.exe",
@@ -10,17 +10,17 @@
         "github": "https://github.com/Canner/WrenAI"
     },
     "autoupdate": {
-        "url": "https://ghfast.top/https://github.com/Canner/WrenAI/releases/download/$version/wren-launcher-windows.zip",
+        "url": "https://gh-proxy.org/https://github.com/Canner/WrenAI/releases/download/$version/wren-launcher-windows.zip",
         "hash": {
             "url": "$url.sha256"
         },
         "notes": [
             "Other available assets:",
-            "https://ghfast.top/https://github.com/Canner/WrenAI/archive/refs/tags/$version.zip"
+            "https://gh-proxy.org/https://github.com/Canner/WrenAI/archive/refs/tags/$version.zip"
         ]
     },
     "notes": [
         "Other available assets:",
-        "https://ghfast.top/https://github.com/Canner/WrenAI/archive/refs/tags/0.29.2.zip"
+        "https://gh-proxy.org/https://github.com/Canner/WrenAI/archive/refs/tags/0.29.2.zip"
     ]
 }

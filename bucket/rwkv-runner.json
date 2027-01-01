@@ -1,6 +1,6 @@
 {
     "version": "1.9.12",
-    "url": "https://ghfast.top/https://github.com/josStorer/RWKV-Runner/releases/download/v1.9.12/RWKV-Runner_windows_x64.exe",
+    "url": "https://gh-proxy.org/https://github.com/josStorer/RWKV-Runner/releases/download/v1.9.12/RWKV-Runner_windows_x64.exe",
     "hash": "5b4ea65018c058863ebe0cdf3262b2179bfe272fec6a61eca19feecdc379926d",
     "license": "GPL-3.0-only",
     "shortcuts": [
@@ -15,7 +15,7 @@
         "github": "https://github.com/josStorer/RWKV-Runner"
     },
     "autoupdate": {
-        "url": "https://ghfast.top/https://github.com/josStorer/RWKV-Runner/releases/download/v$version/RWKV-Runner_windows_x64.exe",
+        "url": "https://gh-proxy.org/https://github.com/josStorer/RWKV-Runner/releases/download/v$version/RWKV-Runner_windows_x64.exe",
         "hash": {
             "url": "$url.sha256"
         }

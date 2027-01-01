@@ -3,7 +3,7 @@
     "description": "Mod Manager for Paradox Games. Official Discord: https://discord.gg/t9JmY8KFrV",
     "homepage": "https://bcssov.github.io/IronyModManager/",
     "license": "GPL-3.0-only",
-    "url": "https://ghfast.top/https://github.com/bcssov/IronyModManager/releases/download/v1.28.116/win-x64.zip",
+    "url": "https://gh-proxy.org/https://github.com/bcssov/IronyModManager/releases/download/v1.28.116/win-x64.zip",
     "hash": "c20286da77ba6f9ed266d7d0064bd9b4bb259c52e20f2cb8c7d6bc2e94a5e02f",
     "checkver": {
         "github": "https://github.com/bcssov/IronyModManager"
@@ -15,7 +15,7 @@
         ]
     ],
     "autoupdate": {
-        "url": "https://ghfast.top/https://github.com/bcssov/IronyModManager/releases/download/v$version/win-x64.zip",
+        "url": "https://gh-proxy.org/https://github.com/bcssov/IronyModManager/releases/download/v$version/win-x64.zip",
         "hash": {
             "url": "$url.sha256"
         }

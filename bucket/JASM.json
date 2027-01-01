@@ -1,6 +1,6 @@
 {
     "version": "2.22.9",
-    "url": "https://ghfast.top/https://github.com/Jorixon/JASM/releases/download/v2.22.9/SelfContained_JASM_v2.22.9.7z",
+    "url": "https://gh-proxy.org/https://github.com/Jorixon/JASM/releases/download/v2.22.9/SelfContained_JASM_v2.22.9.7z",
     "hash": "e7cf98dc22e5670642820848e7e038e4659e1e6bacc22dc897e4ef6480768920",
     "license": "GPL-3.0-only",
     "bin": [
@@ -19,19 +19,19 @@
         "github": "https://github.com/Jorixon/JASM"
     },
     "autoupdate": {
-        "url": "https://ghfast.top/https://github.com/Jorixon/JASM/releases/download/v$version/SelfContained_JASM_v$version.7z",
+        "url": "https://gh-proxy.org/https://github.com/Jorixon/JASM/releases/download/v$version/SelfContained_JASM_v$version.7z",
         "hash": {
             "url": "https://github.com/Jorixon/JASM/releases/download/v$version/JASM_v$version.7z.sha256"
         },
         "notes": [
             "Other available assets:",
-            "https://ghfast.top/https://github.com/Jorixon/JASM/releases/download/v$version/JASM_v$version.7z",
-            "https://ghfast.top/https://github.com/Jorixon/JASM/archive/refs/tags/v$version.zip"
+            "https://gh-proxy.org/https://github.com/Jorixon/JASM/releases/download/v$version/JASM_v$version.7z",
+            "https://gh-proxy.org/https://github.com/Jorixon/JASM/archive/refs/tags/v$version.zip"
         ]
     },
     "notes": [
         "Other available assets:",
-        "https://ghfast.top/https://github.com/Jorixon/JASM/releases/download/v2.22.9/JASM_v2.22.9.7z",
-        "https://ghfast.top/https://github.com/Jorixon/JASM/archive/refs/tags/v2.22.9.zip"
+        "https://gh-proxy.org/https://github.com/Jorixon/JASM/releases/download/v2.22.9/JASM_v2.22.9.7z",
+        "https://gh-proxy.org/https://github.com/Jorixon/JASM/archive/refs/tags/v2.22.9.zip"
     ]
 }

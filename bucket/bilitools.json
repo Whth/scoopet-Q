@@ -1,6 +1,6 @@
 {
     "version": "1.4.7",
-    "url": "https://ghfast.top/https://github.com/btjawa/BiliTools/releases/download/v1.4.7/BiliTools_1.4.7_x64-setup.exe",
+    "url": "https://gh-proxy.org/https://github.com/btjawa/BiliTools/releases/download/v1.4.7/BiliTools_1.4.7_x64-setup.exe",
     "hash": "3778fa4531f846e8ef5b616cccceb2aebb888319930614845e79c3ac93acaac1",
     "license": "GPL-3.0-only",
     "bin": [
@@ -22,27 +22,27 @@
         "script": "Remove-Item \"$dir\\`$PLUGINSDIR\" -Recurse"
     },
     "autoupdate": {
-        "url": "https://ghfast.top/https://github.com/btjawa/BiliTools/releases/download/v$version/BiliTools_$version_x64-setup.exe",
+        "url": "https://gh-proxy.org/https://github.com/btjawa/BiliTools/releases/download/v$version/BiliTools_$version_x64-setup.exe",
         "hash": {
             "url": "https://github.com/btjawa/BiliTools/releases/download/v$version/BiliTools_$version_x64-setup.exe.sha256"
         },
         "notes": [
             "Other available assets:",
-            "https://ghfast.top/https://github.com/btjawa/BiliTools/releases/download/v$version/BiliTools_$version_x64-setup.nsis.zip",
-            "https://ghfast.top/https://github.com/btjawa/BiliTools/releases/download/v$version/BiliTools_$version_x64_zh-CN.msi",
-            "https://ghfast.top/https://github.com/btjawa/BiliTools/releases/download/v$version/BiliTools_$version_x64_zh-CN.msi.zip",
-            "https://ghfast.top/https://github.com/btjawa/BiliTools/releases/download/v$version/BiliTools_universal.app.tar.gz",
-            "https://ghfast.top/https://github.com/btjawa/BiliTools/releases/download/v$version/BiliTools_x64.app.tar.gz",
-            "https://ghfast.top/https://github.com/btjawa/BiliTools/archive/refs/tags/v$version.zip"
+            "https://gh-proxy.org/https://github.com/btjawa/BiliTools/releases/download/v$version/BiliTools_$version_x64-setup.nsis.zip",
+            "https://gh-proxy.org/https://github.com/btjawa/BiliTools/releases/download/v$version/BiliTools_$version_x64_zh-CN.msi",
+            "https://gh-proxy.org/https://github.com/btjawa/BiliTools/releases/download/v$version/BiliTools_$version_x64_zh-CN.msi.zip",
+            "https://gh-proxy.org/https://github.com/btjawa/BiliTools/releases/download/v$version/BiliTools_universal.app.tar.gz",
+            "https://gh-proxy.org/https://github.com/btjawa/BiliTools/releases/download/v$version/BiliTools_x64.app.tar.gz",
+            "https://gh-proxy.org/https://github.com/btjawa/BiliTools/archive/refs/tags/v$version.zip"
         ]
     },
     "notes": [
         "Other available assets:",
-        "https://ghfast.top/https://github.com/btjawa/BiliTools/releases/download/v1.4.7/BiliTools_1.4.7_x64-setup.nsis.zip",
-        "https://ghfast.top/https://github.com/btjawa/BiliTools/releases/download/v1.4.7/BiliTools_1.4.7_x64_zh-CN.msi",
-        "https://ghfast.top/https://github.com/btjawa/BiliTools/releases/download/v1.4.7/BiliTools_1.4.7_x64_zh-CN.msi.zip",
-        "https://ghfast.top/https://github.com/btjawa/BiliTools/releases/download/v1.4.7/BiliTools_universal.app.tar.gz",
-        "https://ghfast.top/https://github.com/btjawa/BiliTools/releases/download/v1.4.7/BiliTools_x64.app.tar.gz",
-        "https://ghfast.top/https://github.com/btjawa/BiliTools/archive/refs/tags/v1.4.7.zip"
+        "https://gh-proxy.org/https://github.com/btjawa/BiliTools/releases/download/v1.4.7/BiliTools_1.4.7_x64-setup.nsis.zip",
+        "https://gh-proxy.org/https://github.com/btjawa/BiliTools/releases/download/v1.4.7/BiliTools_1.4.7_x64_zh-CN.msi",
+        "https://gh-proxy.org/https://github.com/btjawa/BiliTools/releases/download/v1.4.7/BiliTools_1.4.7_x64_zh-CN.msi.zip",
+        "https://gh-proxy.org/https://github.com/btjawa/BiliTools/releases/download/v1.4.7/BiliTools_universal.app.tar.gz",
+        "https://gh-proxy.org/https://github.com/btjawa/BiliTools/releases/download/v1.4.7/BiliTools_x64.app.tar.gz",
+        "https://gh-proxy.org/https://github.com/btjawa/BiliTools/archive/refs/tags/v1.4.7.zip"
     ]
 }

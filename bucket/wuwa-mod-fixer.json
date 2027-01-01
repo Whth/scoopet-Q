@@ -1,6 +1,6 @@
 {
     "version": "3.8.0",
-    "url": "https://ghfast.top/https://github.com/Moonholder/Wuwa_Mod_Fixer/releases/download/v3.8.0/Wuwa_Mod_Fixer_v3.8.0.exe",
+    "url": "https://gh-proxy.org/https://github.com/Moonholder/Wuwa_Mod_Fixer/releases/download/v3.8.0/Wuwa_Mod_Fixer_v3.8.0.exe",
     "hash": "a53fad9ba195ebecb2582c552bb4ad20f05cfc830b69d47579ffd9708b3347ab",
     "license": "Unknown",
     "bin": [
@@ -23,7 +23,7 @@
         "github": "https://github.com/Moonholder/Wuwa_Mod_Fixer"
     },
     "autoupdate": {
-        "url": "https://ghfast.top/https://github.com/Moonholder/Wuwa_Mod_Fixer/releases/download/v$version/Wuwa_Mod_Fixer_v$version.exe",
+        "url": "https://gh-proxy.org/https://github.com/Moonholder/Wuwa_Mod_Fixer/releases/download/v$version/Wuwa_Mod_Fixer_v$version.exe",
         "hash": {
             "url": "https://github.com/Moonholder/Wuwa_Mod_Fixer/releases/download/v$version/Wuwa_Mod_Fixer_v$version.exe.sha256"
         },

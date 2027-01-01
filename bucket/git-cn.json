@@ -52,7 +52,7 @@
             }
         },
         "hash": {
-            "url": "https://ghfast.top/https://github.com/git-for-windows/git/releases/tag/v$version",
+            "url": "https://gh-proxy.org/https://github.com/git-for-windows/git/releases/tag/v$version",
             "regex": "<td>$basename</td>\\s*<td>$sha256</td>"
         }
     }

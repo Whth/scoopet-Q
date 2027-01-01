@@ -1,0 +1,33 @@
+{
+    "version": "0.12.0",
+    "description": "Local inference engine for large language models with OpenAI and Anthropic compatible APIs.",
+    "homepage": "https://github.com/jesdga95/basalt",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://gh-proxy.org/https://github.com/jesdga95/basalt/releases/download/v0.12.0/basalt-v0.12.0-windows-x64.zip",
+            "hash": "80cb6ca543be672c2c8e9bbd63cfaf6680dfaf6cd9686bf8a2d43c2adaf626a8",
+            "extract_dir": "basalt-v0.12.0-windows-x64"
+        }
+    },
+    "bin": [
+        "bin\\basalt.exe",
+        "bin\\basalt-bench.exe",
+        "bin\\basalt-vision.exe"
+    ],
+    "notes": [
+        "Basalt needs an NVIDIA Blackwell GPU (compute capability 12.0/12.1) with an R580+ driver and the CUDA 13 cuBLAS DLLs (cublas64_13.dll, cublasLt64_13.dll) beside basalt.exe or on PATH.",
+        "Run 'uv sync' in the Basalt directory (see 'scoop which basalt') to create the Python environment that 'basalt serve' needs."
+    ],
+    "checkver": {
+        "github": "https://github.com/jesdga95/basalt"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://gh-proxy.org/https://github.com/jesdga95/basalt/releases/download/v$version/basalt-v$version-windows-x64.zip",
+                "extract_dir": "basalt-v$version-windows-x64"
+            }
+        }
+    }
+}

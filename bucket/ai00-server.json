@@ -1,6 +1,6 @@
 {
     "version": "0.7.1",
-    "url": "https://ghfast.top/https://github.com/Ai00-X/ai00_server/releases/download/v0.7.1/ai00_server-v0.7.1-x86_64-pc-windows-msvc.zip",
+    "url": "https://gh-proxy.org/https://github.com/Ai00-X/ai00_server/releases/download/v0.7.1/ai00_server-v0.7.1-x86_64-pc-windows-msvc.zip",
     "hash": "9f54269b5759870df12039aa6749b644afc91bcd2372331ef5f4a19ae6618441",
     "license": "MIT",
     "bin": "ai00-server.exe",
@@ -12,7 +12,7 @@
     },
     "persist": "assets\\configs",
     "autoupdate": {
-        "url": "https://ghfast.top/https://github.com/Ai00-X/ai00_server/releases/download/v$version/ai00_server-v$version-x86_64-pc-windows-msvc.zip",
+        "url": "https://gh-proxy.org/https://github.com/Ai00-X/ai00_server/releases/download/v$version/ai00_server-v$version-x86_64-pc-windows-msvc.zip",
         "hash": {
             "url": "https://github.com/Ai00-X/ai00_server/releases/download/v$version/ai00_server-v$version-x86_64-pc-windows-msvc.zip.sha256"
         }

@@ -25,13 +25,13 @@
         },
         "notes": [
             "Other available assets:",
-            "https://ghfast.top/https://github.com/Whth/BaroBaro/releases/download/v$version/barobaro_$version_x64_en-US.msi",
-            "https://ghfast.top/https://github.com/Whth/BaroBaro/archive/refs/tags/v$version.zip"
+            "https://gh-proxy.org/https://github.com/Whth/BaroBaro/releases/download/v$version/barobaro_$version_x64_en-US.msi",
+            "https://gh-proxy.org/https://github.com/Whth/BaroBaro/archive/refs/tags/v$version.zip"
         ]
     },
     "notes": [
         "Other available assets:",
-        "https://ghfast.top/https://github.com/Whth/BaroBaro/releases/download/v0.2.5/barobaro_0.2.5_x64_en-US.msi",
-        "https://ghfast.top/https://github.com/Whth/BaroBaro/archive/refs/tags/v0.2.5.zip"
+        "https://gh-proxy.org/https://github.com/Whth/BaroBaro/releases/download/v0.2.5/barobaro_0.2.5_x64_en-US.msi",
+        "https://gh-proxy.org/https://github.com/Whth/BaroBaro/archive/refs/tags/v0.2.5.zip"
     ]
 }

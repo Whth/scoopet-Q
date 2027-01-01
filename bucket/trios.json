@@ -1,6 +1,6 @@
 {
     "version": "1.7.0",
-    "url": "https://ghfast.top/https://github.com/wispborne/TriOS/releases/download/1.7.0/TriOS-Windows.zip",
+    "url": "https://gh-proxy.org/https://github.com/wispborne/TriOS/releases/download/1.7.0/TriOS-Windows.zip",
     "hash": "",
     "license": "GPL-3.0-only",
     "bin": "TriOS.exe",
@@ -17,17 +17,17 @@
         "github": "https://github.com/wispborne/TriOS"
     },
     "autoupdate": {
-        "url": "https://ghfast.top/https://github.com/wispborne/TriOS/releases/download/$version/TriOS-Windows.zip",
+        "url": "https://gh-proxy.org/https://github.com/wispborne/TriOS/releases/download/$version/TriOS-Windows.zip",
         "hash": {
             "url": "https://github.com/wispborne/TriOS/releases/download/$version/TriOS-Windows.zip.sha256"
         },
         "notes": [
             "Other available assets:",
-            "https://ghfast.top/https://github.com/wispborne/TriOS/archive/refs/tags/$version.zip"
+            "https://gh-proxy.org/https://github.com/wispborne/TriOS/archive/refs/tags/$version.zip"
         ]
     },
     "notes": [
         "Other available assets:",
-        "https://ghfast.top/https://github.com/wispborne/TriOS/archive/refs/tags/1.7.0.zip"
+        "https://gh-proxy.org/https://github.com/wispborne/TriOS/archive/refs/tags/1.7.0.zip"
     ]
 }

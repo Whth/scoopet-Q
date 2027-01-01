@@ -1,6 +1,6 @@
 {
     "version": "26.6.23.1",
-    "url": "https://ghfast.top/https://github.com/Byte-Nova/Rimworld-Together/releases/download/26.6.23.1/win-x64.zip",
+    "url": "https://gh-proxy.org/https://github.com/Byte-Nova/Rimworld-Together/releases/download/26.6.23.1/win-x64.zip",
     "hash": "0c41114dbf67efab775826ace5a9eacc5a5d93b180ccb60a16401cbb3fd49f46",
     "bin": [
         [
@@ -17,7 +17,7 @@
         "github": "https://github.com/Byte-Nova/Rimworld-Together"
     },
     "autoupdate": {
-        "url": "https://ghfast.top/https://github.com/Byte-Nova/Rimworld-Together/releases/download/$version/win-x64.zip",
+        "url": "https://gh-proxy.org/https://github.com/Byte-Nova/Rimworld-Together/releases/download/$version/win-x64.zip",
         "hash": {
             "url": "$url.sha256"
         }

@@ -9,7 +9,7 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://ghfast.top/https://github.com/filecxx/FileCentipede/releases/download/2.9/filecxx_2.9_win_x64.zip",
+            "url": "https://gh-proxy.org/https://github.com/filecxx/FileCentipede/releases/download/2.9/filecxx_2.9_win_x64.zip",
             "hash": "846d39d47ac0ebf3635076ca82d28f65fc1e6d5645d7fcb8d8b743e4b1a82465"
         }
     },
@@ -56,7 +56,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://ghfast.top/https://github.com/filecxx/FileCentipede/releases/download/$version/filecxx_$version_win_x64.zip"
+                "url": "https://gh-proxy.org/https://github.com/filecxx/FileCentipede/releases/download/$version/filecxx_$version_win_x64.zip"
             }
         }
     }

@@ -1,6 +1,6 @@
 {
     "version": "3.6.0",
-    "url": "https://ghfast.top/https://github.com/caorushizi/mediago/releases/download/v3.6.0/mediago-portable-win32-x64-3.6.0.exe",
+    "url": "https://gh-proxy.org/https://github.com/caorushizi/mediago/releases/download/v3.6.0/mediago-portable-win32-x64-3.6.0.exe",
     "hash": "37ca622d729d499d377ca4be27a85682b0459a34abd911703f27622aab12bb04",
     "license": "GPL-3.0-only",
     "bin": [
@@ -25,19 +25,19 @@
         ]
     },
     "autoupdate": {
-        "url": "https://ghfast.top/https://github.com/caorushizi/mediago/releases/download/v$version/mediago-portable-win32-x64-$version.exe",
+        "url": "https://gh-proxy.org/https://github.com/caorushizi/mediago/releases/download/v$version/mediago-portable-win32-x64-$version.exe",
         "hash": {
             "url": "https://github.com/caorushizi/mediago/releases/download/v$version/mediago-portable-win32-x64-$version.exe.sha256"
         },
         "notes": [
             "Other available assets:",
-            "https://ghfast.top/https://github.com/caorushizi/mediago/releases/download/v$version/mediago-setup-win32-x64-$version.exe",
-            "https://ghfast.top/https://github.com/caorushizi/mediago/archive/refs/tags/v$version.zip"
+            "https://gh-proxy.org/https://github.com/caorushizi/mediago/releases/download/v$version/mediago-setup-win32-x64-$version.exe",
+            "https://gh-proxy.org/https://github.com/caorushizi/mediago/archive/refs/tags/v$version.zip"
         ]
     },
     "notes": [
         "Other available assets:",
-        "https://ghfast.top/https://github.com/caorushizi/mediago/releases/download/v3.6.0/mediago-setup-win32-x64-3.6.0.exe",
-        "https://ghfast.top/https://github.com/caorushizi/mediago/archive/refs/tags/v3.6.0.zip"
+        "https://gh-proxy.org/https://github.com/caorushizi/mediago/releases/download/v3.6.0/mediago-setup-win32-x64-3.6.0.exe",
+        "https://gh-proxy.org/https://github.com/caorushizi/mediago/archive/refs/tags/v3.6.0.zip"
     ]
 }
