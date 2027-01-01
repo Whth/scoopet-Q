@@ -1,10 +1,10 @@
 {
-    "version": "160.8",
+    "version": "160.9",
     "description": "The automation tower defense RTS",
     "homepage": "https://mindustrygame.github.io/",
     "license": "GPL-3.0-only",
-    "url": "https://gh-proxy.org/https://github.com/Anuken/Mindustry/releases/download/v160.8/Mindustry.jar",
-    "hash": "6dd6da921d5021a84823456e05b477ee8de8511990d40de850b37dd0905152f2",
+    "url": "https://gh-proxy.org/https://github.com/Anuken/Mindustry/releases/download/v160.9/Mindustry.jar",
+    "hash": "6ba1e7d9464d212eba7b1aa1808a1812b9924c0be766faa4a54a2f1511fb31a1",
     "bin": [
         [
             "java.exe",
