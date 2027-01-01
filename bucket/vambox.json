@@ -1,7 +1,7 @@
 {
-    "version": "1.2.2",
-    "url": "https://gh-proxy.org/https://github.com/NaturalWhiteX/vambox-release/releases/download/1.2.2/vambox-v1.2.2.7z",
-    "hash": "f9cdd84ca9f91effe27a0d669cb7275f1ccc79b99d862e2b99bd4b9a2ae4052a",
+    "version": "1.2.3",
+    "url": "https://gh-proxy.org/https://github.com/NaturalWhiteX/vambox-release/releases/download/1.2.3/vambox-v1.2.3.7z",
+    "hash": "9e434db9b4c29ff670fe120a75d01018b11b93bef82a21188a6fa75f2ac02ca4",
     "license": "GPL-3.0-only",
     "shortcuts": [
         [
@@ -27,6 +27,6 @@
     },
     "notes": [
         "Other available assets:",
-        "https://gh-proxy.org/https://github.com/NaturalWhiteX/vambox-release/archive/refs/tags/1.2.2.zip"
+        "https://gh-proxy.org/https://github.com/NaturalWhiteX/vambox-release/archive/refs/tags/1.2.3.zip"
     ]
 }
